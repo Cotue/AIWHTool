@@ -1,7 +1,3 @@
-# Herramientas de atención con IA para WhatsApp Business
-
-**Ruta preliminar para dos desarrolladores · Pymes de Costa Rica**  
-16 de diciembre de 2026 · Propuesta para la primera reunión de producto
 
 ## 1. Qué vamos a construir
 
